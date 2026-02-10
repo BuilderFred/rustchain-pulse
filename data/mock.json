@@ -1,0 +1,25 @@
+{
+  "health": {
+    "node_a": "online",
+    "node_b": "online",
+    "node_c": "online",
+    "latency_ms": 42
+  },
+  "epoch": {
+    "id": 1284,
+    "pot_size_rtc": 12500,
+    "enrolled_miners": 48,
+    "time_remaining_sec": 3600
+  },
+  "miners": [
+    {"id": "Ryzen9-x86", "arch": "modern", "last_attest": 1707520000, "multiplier": 1.0},
+    {"id": "PowerMac-G4", "arch": "g4", "last_attest": 1707520100, "multiplier": 15.0},
+    {"id": "iMac-G5", "arch": "g5", "last_attest": 1707520200, "multiplier": 8.0},
+    {"id": "MacBook-M2", "arch": "apple_silicon", "last_attest": 1707520300, "multiplier": 1.2}
+  ],
+  "stats": {
+    "total_supply": 8300000,
+    "total_burned": 125430,
+    "active_miners": 456
+  }
+}
